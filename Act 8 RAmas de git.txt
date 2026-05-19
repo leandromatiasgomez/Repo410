@@ -1,0 +1,16 @@
+1) ¿Que es una rama en GIT?¿Para que sirve?
+2) ¿Cuál es el comando que utilizamos para visualizar todas las ramas del repositorio local?
+3) ¿Cuál es el comando que utilizamos para crear otra rama?
+4) ¿Cuál es el comando que utilizamos para posicionarnos en otra rama?
+5) ¿Para que utilizamos git merge?
+
+1- Una rama representa la linea independiente de desarrollo en git.
+Sirve para organizacion de equipo y llevar un mejor desarrollo del proyecto
+
+2. Git branch muestra la lista de ramas
+
+3- Git branch "nombre de la rama" crea una rama
+
+4-git checkout "nombre de la rama a la que queremos llegar" se posiciona en la rama
+
+5- El git merge se utiliza para fusionar dos ramas independientes
